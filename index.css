@@ -1,2 +1,44 @@
 @import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
 
+.bg-container {
+    height: 100vh;
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/hotelbg.png");
+    background-size: cover;
+    padding: 25px;
+}
+
+.sub-card {
+    background-color: #000000e6;
+    color: #ffffff;
+    border-radius: 25px;
+    padding: 24px;
+}
+
+.heading {
+    font-family: "Bree Serif";
+    font-size: 28px;
+}
+
+.hotel-description {
+    font-family: "Roboto";
+    font-size: 18px;
+}
+
+.hotel-price {
+    font-family: "Bree Serif";
+    font-size: 26px;
+}
+
+.button-card {
+    text-align: center;
+    padding: 25px;
+}
+
+.hotel-button {
+    width: 136px;
+    height: 38px;
+    font-family: "Roboto";
+    font-size: 14px;
+    border-radius: 10px;
+    border: none;
+}
